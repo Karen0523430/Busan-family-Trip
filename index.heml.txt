@@ -1,0 +1,72 @@
+HTML
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>釜山浪漫之旅 ✈️ 行程表</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; background-color: #f4f4f4; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 8px; }
+        h1 { text-align: center; color: #333; }
+        .day-section { margin-bottom: 30px; border-bottom: 2px solid #ddd; padding-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+        th { background-color: #f8f8f8; }
+        .event { text-align: left; padding: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>釜山浪漫之旅 ✈️ 行程總覽</h1>
+        
+        <!-- 這邊將您的圖片行程轉化為 HTML 表格 -->
+        <table>
+            <thead>
+                <tr>
+                    <th>時間</th>
+                    <th>7/7 (二)</th>
+                    <th>7/8 (三)</th>
+                    <th>7/9 (四)</th>
+                    <th>7/10 (五)</th>
+                    <th>7/11 (六)</th>
+                    <th>7/12 (日)</th>
+                    <th>7/13 (一)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>上午</td>
+                    <td class="event">04:15 出門<br>05:55 到機場<br>07:55-11:15 飛行</td>
+                    <td class="event">自然島鹽麵包<br>9:00-9:30 膠囊列車<br>9:30-11:30 清沙埔</td>
+                    <td class="event">退房寄放行李<br>飯店吃早餐<br>海東龍宮寺</td>
+                    <td class="event">Egg Drop</td>
+                    <td class="event">飯店早餐<br>松島海上纜車</td>
+                    <td class="event">飯店早餐</td>
+                    <td class="event">Egg Box<br>扭蛋店<br>買鞋</td>
+                </tr>
+                <tr>
+                    <td>下午</td>
+                    <td class="event">12:00 出機場<br>Check in/換錢<br>魚糕/糖餅<br>海灘/夜市</td>
+                    <td class="event">11:30 海岸列車<br>午餐/水族館<br>海雲台大街</td>
+                    <td class="event">午餐：樂天世界<br>斜坡滑車(1.5H)</td>
+                    <td class="event">Arte Museum<br>明星一隻雞<br>南浦洞/百貨</td>
+                    <td class="event">紅油短桿麵<br>大創休息<br>李在模披薩<br>廣安里無人機</td>
+                    <td class="event">配眼鏡/藥局<br>市場採買<br>移動至釜山站<br>豬肉湯飯</td>
+                    <td class="event">LASOOP<br>浦項咖啡街<br>CU買晚餐</td>
+                </tr>
+                <tr>
+                    <td>晚上</td>
+                    <td class="event">伍班長烤肉<br>Daiso</td>
+                    <td class="event">小香牛肋排<br>買橋村炸雞</td>
+                    <td class="event">味贊王鹽烤肉<br>移動至南浦洞</td>
+                    <td class="event">晚餐/CU</td>
+                    <td class="event">廣安里無人機</td>
+                    <td class="event">回飯店休息</td>
+                    <td class="event">回飯店</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
